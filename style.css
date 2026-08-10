@@ -1,0 +1,97 @@
+/* Gen-Z Tech/Gaming Font */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+
+/* Dark Cyberpunk Vibe Background */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #09090b; /* Deep pitch black/gray */
+    /* Subtle glowing light from the top */
+    background-image: radial-gradient(circle at 50% 0%, #1f1f2e 0%, #09090b 70%);
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+    color: #e2e8f0;
+}
+
+/* Edgy Tech Input Box */
+#INPUTID {
+    padding: 16px 20px;
+    width: 320px;
+    background: #14141c;
+    border: 2px solid #27273a;
+    border-right: none;
+    border-radius: 8px 0 0 8px; /* Sharp modern curves */
+    color: #00ffcc; /* Neon Cyan text when typing */
+    font-size: 16px;
+    outline: none;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+#INPUTID::placeholder {
+    color: #525266;
+}
+
+#INPUTID:focus {
+    border-color: #00ffcc;
+    box-shadow: -5px 0 20px rgba(0, 255, 204, 0.15); /* Glowing effect */
+}
+
+/* Neon Glow Button */
+#btnID {
+    padding: 16px 32px;
+    background: #00ffcc;
+    color: #000000;
+    border: 2px solid #00ffcc;
+    border-radius: 0 8px 8px 0;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: inherit;
+    margin-left: -2px;
+}
+
+/* Button Hover - Cyberpunk glitch/glow effect */
+#btnID:hover {
+    background: transparent;
+    color: #00ffcc;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.4);
+}
+
+/* List Container */
+#taskID {
+    margin-top: 50px;
+    padding: 0;
+    width: 100%;
+    max-width: 440px;
+}
+
+/* Dark Mode Task Cards */
+#taskID li {
+    list-style: none;
+    background: #14141c;
+    margin-bottom: 12px;
+    padding: 18px 24px;
+    border-radius: 8px;
+    border: 1px solid #27273a;
+    border-left: 4px solid #00ffcc; /* Neon side line */
+    font-size: 16px;
+    font-weight: 500;
+    color: #f8fafc;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+/* Task Hover - Slides right with a glow */
+#taskID li:hover {
+    transform: translateX(10px);
+    border-color: #00ffcc;
+    background: #1c1c28;
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.1);
+}
