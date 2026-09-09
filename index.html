@@ -1,28 +1,36 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>MY TO-DO APP</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobMe - Job Seeker Login</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div>
-        <input type="text" id="INPUTID" placeholder="write your task">
 
+    <div class="login-container">
+        <h2>JobMe</h2>
+        <p>Job Seeker Login</p>
 
-        <button id="btnID" onclick="addtask()"> ADD </button>
+        <!-- Live greeting will appear here -->
+        <p id="liveGreeting" class="greeting-text"></p>
 
-        <ul id="taskid">
-            <li>Task 1</li>
-            <li>Task 2</li>
-            <li>Task 3</li>
+        <div class="input-group">
+            <label for="email">Email</label>
+            <input type="text" id="emailInput" placeholder="Enter your email">
+        </div>
 
-        </ul>
+        <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="passwordInput" placeholder="Enter your password">
+        </div>
 
+        <button class="login-btn">Login to find jobs</button>
+
+        <!-- Success/Error Message will appear here -->
+        <div id="messageBox" class="hidden"></div>
     </div>
 
-    <script src ="script.js"></script>
-
+    <script src="app.js"></script>
 </body>
-
 </html>

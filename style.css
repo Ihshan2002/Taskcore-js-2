@@ -1,97 +1,89 @@
-/* Gen-Z Tech/Gaming Font */
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
-
-/* Dark Cyberpunk Vibe Background */
 body {
-    margin: 0;
-    padding: 0;
-    min-height: 100vh;
-    background-color: #09090b; /* Deep pitch black/gray */
-    /* Subtle glowing light from the top */
-    background-image: radial-gradient(circle at 50% 0%, #1f1f2e 0%, #09090b 70%);
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    padding-top: 100px;
-    color: #e2e8f0;
+    height: 100vh;
+    margin: 0;
 }
 
-/* Edgy Tech Input Box */
-#INPUTID {
-    padding: 16px 20px;
-    width: 320px;
-    background: #14141c;
-    border: 2px solid #27273a;
-    border-right: none;
-    border-radius: 8px 0 0 8px; /* Sharp modern curves */
-    color: #00ffcc; /* Neon Cyan text when typing */
-    font-size: 16px;
-    outline: none;
-    font-family: inherit;
-    transition: 0.3s;
+.login-container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
 }
 
-#INPUTID::placeholder {
-    color: #525266;
+h2 {
+    color: #2c3e50;
+    margin-bottom: 5px;
 }
 
-#INPUTID:focus {
-    border-color: #00ffcc;
-    box-shadow: -5px 0 20px rgba(0, 255, 204, 0.15); /* Glowing effect */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
 }
 
-/* Neon Glow Button */
-#btnID {
-    padding: 16px 32px;
-    background: #00ffcc;
-    color: #000000;
-    border: 2px solid #00ffcc;
-    border-radius: 0 8px 8px 0;
-    font-size: 16px;
-    font-weight: 700;
-    text-transform: uppercase;
-    cursor: pointer;
-    transition: 0.3s;
-    font-family: inherit;
-    margin-left: -2px;
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555;
 }
 
-/* Button Hover - Cyberpunk glitch/glow effect */
-#btnID:hover {
-    background: transparent;
-    color: #00ffcc;
-    box-shadow: 0 0 20px rgba(0, 255, 204, 0.4);
-}
-
-/* List Container */
-#taskID {
-    margin-top: 50px;
-    padding: 0;
+input {
     width: 100%;
-    max-width: 440px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
 }
 
-/* Dark Mode Task Cards */
-#taskID li {
-    list-style: none;
-    background: #14141c;
-    margin-bottom: 12px;
-    padding: 18px 24px;
-    border-radius: 8px;
-    border: 1px solid #27273a;
-    border-left: 4px solid #00ffcc; /* Neon side line */
-    font-size: 16px;
-    font-weight: 500;
-    color: #f8fafc;
-    transition: all 0.2s ease;
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
     cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
 }
 
-/* Task Hover - Slides right with a glow */
-#taskID li:hover {
-    transform: translateX(10px);
-    border-color: #00ffcc;
-    background: #1c1c28;
-    box-shadow: 0 0 15px rgba(0, 255, 204, 0.1);
+.login-btn:hover {
+    background-color: #2980b9;
+}
+
+.greeting-text {
+    color: #8e44ad;
+    font-size: 14px;
+    font-style: italic;
+    min-height: 20px;
+}
+
+/* Dynamic Classes for JS */
+.hidden {
+    display: none;
+}
+
+.error-msg {
+    display: block;
+    background-color: #ffeaa7;
+    color: #d63031;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.success-msg {
+    display: block;
+    background-color: #55efc4;
+    color: #00b894;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 15px;
 }
